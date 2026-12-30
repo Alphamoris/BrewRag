@@ -1,8 +1,8 @@
-<!-- Modified for Operator on 2026-12-30; see MODIFICATIONS.md. -->
+<!-- Modified for BrewRag on 2026-12-30; see MODIFICATIONS.md. -->
 
 <div align="center">
 
-# Operator
+# BrewRag
 
 ### Turn scattered information into evidence-backed answers and useful AI workflows.
 
@@ -20,11 +20,9 @@ A self-hosted workspace for document intelligence, knowledge retrieval, and agen
 
 Useful AI starts before the first prompt. It starts with extracting the right information, keeping it connected to its source, finding it when a question arrives, and giving applications a dependable way to use it.
 
-**Operator brings those stages into one workspace.** Connect business information, process complex documents, organize searchable datasets, build assistants, and assemble agent workflows. Inspect the material behind an answer and tune the pipeline that produced it.
+**BrewRag brings those stages into one workspace.** Connect business information, process complex documents, organize searchable datasets, build assistants, and assemble agent workflows. Inspect the material behind an answer and tune the pipeline that produced it.
 
 The platform combines a **Go backend**, a **React and TypeScript interface**, a **Python SDK**, and a **Tauri desktop shell**. Model providers, document engines, and data connectors sit behind dedicated integration boundaries, giving teams room to adapt the system to their infrastructure and applications.
-
-> **Naming in this checkout:** Operator is the product name used in this README. Repository paths, executable names, SDK imports, configuration variables, and the application UI currently retain the `BrewRag` identity. The instructions below use those existing identifiers so they match the code. A complete application rename is separate from this README update.
 
 ## Navigate
 
@@ -42,7 +40,7 @@ The platform combines a **Go backend**, a **React and TypeScript interface**, a 
 
 ## What you can build
 
-| Experience | How Operator supports it |
+| Experience | How BrewRag supports it |
 | :--- | :--- |
 | **An internal knowledge assistant** | Combine selected datasets with conversational retrieval and source citations. |
 | **A document research workspace** | Parse source files, inspect chunks, test retrieval, and follow evidence back to documents. |
