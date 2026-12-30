@@ -1,0 +1,15 @@
+BrewRag
+Copyright 2026 Dhanush Kumar S
+
+This product includes software developed by The InfiniFlow Authors.
+Copyright 2023-2026 The InfiniFlow Authors. All Rights Reserved.
+
+Derived from RAGFlow, licensed under Apache License 2.0:
+https://github.com/infiniflow/ragflow
+Source revision: b9780bca5f8eebeec27dd4f874b9a14b57e4d87a
+
+BrewRag modifications dated 2026-12-30: independent product naming,
+assets, documentation, configuration and repository initialization.
+Original copyright headers and third-party license notices are retained.
+This notice records provenance; upstream authors do not endorse BrewRag.
+See LICENSE and MODIFICATIONS.md. Dependency licenses remain applicable.

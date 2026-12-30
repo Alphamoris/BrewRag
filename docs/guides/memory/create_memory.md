@@ -1,0 +1,27 @@
+<!-- Modified for BrewRag on 2026-12-30; see MODIFICATIONS.md. -->
+---
+sidebar_position: 1
+slug: /use_memory
+sidebar_label: Create Memory
+title: Create Memory
+sidebar_custom_props: {
+  categoryIcon: LucideCirclePlus
+}
+---
+
+# Memory
+
+This chapter describes how to create and configure memories in BrewRag, view and manage messages, and save and retrieve memories in Agents. Memories are used to save conversation content and extraction results generated during Agent execution, helping Agents reuse historical context in subsequent conversations or tasks.
+
+
+
+## Create Memory
+
+1. Open **Context > Memory**.
+2. Click **Create memory**.
+3. Enter the memory name.
+4. Select the memory type, embedding model, and large language model.
+5. Click **Confirm** to create the memory.
+6. After confirmation, enter the memory list or details page.
+
+

@@ -1,0 +1,10 @@
+name: Bug report
+description: Report a BrewRag issue
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include reproduction steps, expected behavior and your BrewRag version.
+    validations:
+      required: true

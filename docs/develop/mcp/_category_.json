@@ -1,0 +1,11 @@
+{
+  "label": "MCP",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Guides for exposing BrewRag tools through MCP and connecting external MCP servers to BrewRag."
+  },
+  "customProps": {
+    "categoryIcon": "SiModelcontextprotocol"
+  }
+}

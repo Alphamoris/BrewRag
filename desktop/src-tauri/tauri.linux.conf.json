@@ -1,0 +1,15 @@
+{
+  "bundle": {
+    "targets": [
+      "deb",
+      "appimage"
+    ],
+    "resources": [
+      "binaries/brewrag-desktop",
+      "resource",
+      "conf",
+      "deepdoc",
+      "deps"
+    ]
+  }
+}

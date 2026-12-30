@@ -1,0 +1,11 @@
+{
+  "label": "Admin Tools",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "Manage BrewRag with the Admin UI or BrewRag CLI."
+  },
+  "customProps": {
+    "categoryIcon": "LucideUserCog"
+  }
+}
